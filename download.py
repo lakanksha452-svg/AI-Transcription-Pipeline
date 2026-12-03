@@ -25,6 +25,10 @@ if "youtube.com" in url or "youtu.be" in url:
         ]
     }
 
+    cookie_file = os.getenv("YOUTUBE_COOKIES_FILE")
+    if cookie_file:
+        options["cookiefile"] = cookie_file
+
     with yt_dlp.YoutubeDL(options) as ydl:
         ydl.download([url])
 

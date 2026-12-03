@@ -1,0 +1,10 @@
+.venv/
+.git/
+.github/
+__pycache__/
+*.pyc
+.env
+.vscode/
+output/
+*.log
+cookies.txt
